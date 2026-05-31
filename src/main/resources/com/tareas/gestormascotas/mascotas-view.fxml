@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" prefHeight="396.0" prefWidth="298.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tareas.gestormascotas.controlador.MascotaController">
+   <MenuBar>
+     <menus>
+       <Menu mnemonicParsing="false" text="Archivo">
+         <items>
+           <MenuItem mnemonicParsing="false" text="Salir" />
+         </items>
+       </Menu>
+       <Menu mnemonicParsing="false" text="Edit">
+         <items>
+           <MenuItem mnemonicParsing="false" text="Delete" />
+         </items>
+       </Menu>
+       <Menu mnemonicParsing="false" text="Help">
+         <items>
+           <MenuItem mnemonicParsing="false" text="About" />
+         </items>
+       </Menu>
+     </menus>
+   </MenuBar>
+
+    <Label text="Ingresar Nuevo Perro" />
+    <TextField fx:id="txtNombre" prefWidth="150.0" promptText="Nombre">
+      <effect>
+         <Blend />
+      </effect>
+      <VBox.margin>
+         <Insets left="20.0" right="20.0" />
+      </VBox.margin></TextField>
+    <TextField fx:id="txtEdad" promptText="Edad">
+      <VBox.margin>
+         <Insets left="20.0" right="20.0" />
+      </VBox.margin></TextField>
+    <TextField fx:id="txtRaza" promptText="Raza">
+      <VBox.margin>
+         <Insets left="20.0" right="20.0" />
+      </VBox.margin></TextField>
+    <Label fx:id="lblMensaje" />
+    <Button onAction="#guardarMascota" text="Guardar en Base de Datos" />
+</VBox>
